@@ -1,0 +1,247 @@
+{
+  "activities": [
+    {
+        "id": 1,
+        "name": "Otaru Canal",
+        "google_map": "https://www.google.com/maps/embed?pb=!1m28!1m12!1m3!1d1454.2624440699115!2d141.00025698920047!3d43.198478992781844!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m13!3e2!4m5!1s0x5f0ae14f29e569b7%3A0xfdf531a755effd03!2sOMO5%20Otaru%20by%20Hoshino%20Resorts%2C%201%20Chome-6-31%20Ironai%2C%20Otaru%2C%20Hokkaido%20047-0031%2C%20Japan!3m2!1d43.198443499999996!2d141.0004366!4m5!1s0x5f0ae16457554cd1%3A0x4ee07ad75699721!2sOtaru%20Canal%2C%20Minatomachi%2C%20Otaru%2C%20Hokkaido%20047-0007%2C%20Japan!3m2!1d43.199041!2d141.0021176!5e0!3m2!1sen!2sau!4v1769834189201!5m2!1sen!2sau",
+        "website": "https://www.visit-otaru-en.info/"
+    },
+    {
+        "id": 2,
+        "name": "Sankaku Market",
+        "google_map": "https://maps.google.com/?q=Sankaku+Market+Otaru",
+        "website": "https://otaru-sankaku.com/"
+    },
+    {
+        "id": 3,
+        "name": "Rest and recover from travel",
+        "google_map": "https://maps.google.com/?q=Otaru",
+        "website": ""
+    },
+    {
+        "id": 4,
+        "name": "Kiroro Snow Resort",
+        "google_map": "https://maps.google.com/?q=Kiroro+Snow+World",
+        "website": "https://www.kiroro.co.jp/"
+    },
+    {
+        "id": 5,
+        "name": "Dinner in Otaru",
+        "google_map": "https://maps.google.com/?q=Otaru+restaurants",
+        "website": ""
+    },
+    {
+        "id": 6,
+        "name": "Snow Tubing",
+        "google_map": "https://maps.google.com/?q=Kiroro+Snow+World",
+        "website": "https://www.kiroro.co.jp/"
+    },
+    {
+        "id": 7,
+        "name": "Night Skiing",
+        "google_map": "https://maps.google.com/?q=Kiroro+Snow+World",
+        "website": "https://www.kiroro.co.jp/"
+    },
+    {
+        "id": 8,
+        "name": "Otaru Music Box Museum",
+        "google_map": "https://maps.google.com/?q=Otaru+Music+Box+Museum",
+        "google_map_direction": "https://www.google.com/maps/embed?pb=!1m28!1m12!1m3!1d5817.428499718844!2d140.999478201134!3d43.194506284510304!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m13!3e2!4m5!1s0x5f0ae14f29e569b7%3A0xfdf531a755effd03!2sOMO5%20Otaru%20by%20Hoshino%20Resorts%2C%201%20Chome-6-31%20Ironai%2C%20Otaru%2C%20Hokkaido%20047-0031%2C%20Japan!3m2!1d43.198443499999996!2d141.0004366!4m5!1s0x5f0ae05a5c0c6207%3A0xb4994e82f592e5c7!2sOtaru%20Music%20Box%20Museum%2C%204-1%20Sumiyoshicho%2C%20Otaru%2C%20Hokkaido%20047-0015%2C%20Japan!3m2!1d43.1905754!2d141.00783769999998!5e0!3m2!1sen!2sau!4v1770803754712!5m2!1sen!2sau",
+        "website": "https://www.otaru-orgel.co.jp/"
+    },
+    {
+        "id": 9,
+        "name": "LeTAO Dessert Café",
+        "google_map": "https://maps.google.com/?q=LeTAO+Otaru",
+        "website": "https://www.letao.jp/"
+    },
+    {
+        "id": 10,
+        "name": "Sakaimachi Street Shopping",
+        "google_map": "https://maps.google.com/?q=Sakaimachi+Street+Otaru",
+        "website": ""
+    },
+    {
+        "id": 11,
+        "name": "Otaru Aquarium",
+        "google_map": "https://maps.app.goo.gl/pinQBiQYb1bwXt4L7",
+        "google_map_direction": "https://www.google.com/maps/embed?pb=!1m28!1m12!1m3!1d23260.902250397936!2d140.9856714640267!3d43.21761040205501!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m13!3e0!4m5!1s0x5f0ae14f29e569b7%3A0xfdf531a755effd03!2sOMO5%20Otaru%20by%20Hoshino%20Resorts%2C%201%20Chome-6-31%20Ironai%2C%20Otaru%2C%20Hokkaido%20047-0031%2C%20Japan!3m2!1d43.198443499999996!2d141.0004366!4m5!1s0x5f0b1e053ca52a85%3A0x1b305a22d361451!2sOtaru%20Aquarium%2C%203%20Chome-303%20Shukutsu%2C%20Otaru%2C%20Hokkaido%20047-0047%2C%20Japan!3m2!1d43.2369305!2d141.0119143!5e0!3m2!1sen!2sau!4v1770804251199!5m2!1sen!2sau",
+        "website": "https://otaru-aq.jp/",
+        "distance": "5.5 km",
+        "notes": "15 min Drive"
+    },
+    {
+        "id": 12,
+        "name": "Onsen Visit in Otaru",
+        "google_map": "https://maps.google.com/?q=Otaru+Onsen",
+        "website": ""
+    },
+    {
+        "id": 13,
+        "name": "Shiroi Koibito Park",
+        "google_map": "https://maps.google.com/?q=Shiroi+Koibito+Park",
+        "website": "https://www.shiroikoibitopark.jp/"
+    },
+    {
+        "id": 14,
+        "name": "Odori Park",
+        "google_map": "https://maps.google.com/?q=Odori+Park+Sapporo",
+        "website": ""
+    },
+    {
+        "id": 15,
+        "name": "Sapporo TV Tower",
+        "google_map": "https://maps.google.com/?q=Sapporo+TV+Tower",
+        "website": "https://www.tv-tower.co.jp/"
+    },
+    {
+        "id": 16,
+        "name": "Nijo Market",
+        "google_map": "https://maps.google.com/?q=Nijo+Market+Sapporo",
+        "website": ""
+    },
+    {
+        "id": 17,
+        "name": "Asarigawa Onsen Ski Resort",
+        "google_map": "https://maps.google.com/?q=Asarigawa+Onsen+Ski+Resort",
+        "website": "https://www.asarigawa.net/"
+    },
+    {
+        "id": 18,
+        "name": "Nikka Whisky Distillery Yoichi",
+        "google_map": "https://maps.google.com/?q=Nikka+Whisky+Yoichi+Distillery",
+        "website": "https://www.nikka.com/distilleries/yoichi/"
+    },
+    {
+        "id": 19,
+        "name": "Fruits Park Niki",
+        "google_map": "https://maps.google.com/?q=Fruits+Park+Niki",
+        "website": ""
+    },
+    {
+        "id": 20,
+        "name": "Sapporo Kokusai Ski Resort",
+        "google_map": "https://maps.app.goo.gl/UjqEqGvU9icsnMbM7",
+        "google_map_direction": "https://www.google.com/maps/embed?pb=!1m28!1m12!1m3!1d93169.09779214894!2d140.96113021310487!3d43.13530823724796!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m13!3e0!4m5!1s0x5f0ae14f29e569b7%3A0xfdf531a755effd03!2sOMO5%20Otaru%20by%20Hoshino%20Resorts%2C%201%20Chome-6-31%20Ironai%2C%20Otaru%2C%20Hokkaido%20047-0031%2C%20Japan!3m2!1d43.198443499999996!2d141.0004366!4m5!1s0x5f0adbce3e252739%3A0xeab3b0f2ca4ec210!2zU2FwcG9ybyBLb2t1c2FpIFNraSBSZXNvcnQsIEphcGFuLCDjgJIwNjEtMjMwMSBIb2trYWlkbywgU2FwcG9ybywgTWluYW1pIFdhcmQsIErFjXphbmtlaSwgOTM355Wq5Zyw5YWI!3m2!1d43.0722253!2d141.0827825!5e0!3m2!1sen!2sau!4v1771500163793!5m2!1sen!2sau",
+        "website": "https://www.sapporo-kokusai.jp/",
+        "distance": "23.00 km",
+        "notes": "30 min drive"
+    },
+    {
+        "id": 21,
+        "name": "Jozankei Onsen",
+        "google_map": "https://maps.google.com/?q=Jozankei+Onsen",
+        "website": ""
+    },{
+        "id": 22,
+        "name": "Tanaka Sake Brewery, Kikkogura / Tanaka Sake Brewing Co., Ltd.",
+        "google_map": "https://maps.app.goo.gl/DtqDBCKQsimB2hMw8",
+        "google_map_direction": "https://www.google.com/maps/embed?pb=!1m28!1m12!1m3!1d5817.638883810881!2d141.00180040113364!3d43.192299284510916!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m13!3e2!4m5!1s0x5f0ae14f29e569b7%3A0xfdf531a755effd03!2sOMO5%20Otaru%20by%20Hoshino%20Resorts%2C%201%20Chome-6-31%20Ironai%2C%20Otaru%2C%20Hokkaido%20047-0031%2C%20Japan!3m2!1d43.198443499999996!2d141.0004366!4m5!1s0x5f0ae05dbab8742b%3A0x23cb0d18c1f4e0a8!2sTanaka%20Sake%20Brewery%2C%20Kikkogura%20%2F%20Tanaka%20Sake%20Brewing%20Co.%2C%20Ltd.%2C%202-2%20Nobukacho%2C%20Otaru%2C%20Hokkaido%20047-0016%2C%20Japan!3m2!1d43.18616!2d141.01341309999998!5e0!3m2!1sen!2sau!4v1769861756150!5m2!1sen!2sau",
+        "website": "https://www.tripadvisor.com/Attraction_Review-g298153-d1424120-Reviews-Tanaka_Sake_Brewing_Kikkogura-Otaru_Hokkaido.html",
+        "notes": "Long walk"
+    },{
+        "id": 23,
+        "name": "Otaru Denuki-Koji Alleyway",
+        "google_map": "https://maps.app.goo.gl/DtqDBCKQsimB2hMw8",
+        "google_map_direction": "https://www.google.com/maps/embed?pb=!1m28!1m12!1m3!1d2908.527260624549!2d140.99837072745595!3d43.198429221127434!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m13!3e0!4m5!1s0x5f0ae14f29e569b7%3A0xfdf531a755effd03!2sOMO5%20Otaru%20by%20Hoshino%20Resorts%2C%201%20Chome-6-31%20Ironai%2C%20Otaru%2C%20Hokkaido%20047-0031%2C%20Japan!3m2!1d43.198443499999996!2d141.0004366!4m5!1s0x5f0ae04d712d09a9%3A0x509bca7063835bf3!2sDenuki-Koji%20St%2C%20Otaru%2C%20Hokkaido%2C%20Japan!3m2!1d43.1987631!2d141.0012141!5e0!3m2!1sen!2sau!4v1770468770521!5m2!1sen!2sau",
+        "website": "https://www.visit-hokkaido.jp/en/spot/detail_12801.html",
+        "notes": "Street Food"
+    },{
+        "id": 24,
+        "name": "Kiroro Ski Restort",
+        "google_map": "https://maps.app.goo.gl/ksRcmoQYneQUJDBg6",
+        "google_map_direction": "https://www.google.com/maps/embed?pb=!1m28!1m12!1m3!1d93172.5417384935!2d140.9042381130299!3d43.13304773740005!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m13!3e0!4m5!1s0x5f0ae14f29e569b7%3A0xfdf531a755effd03!2sOMO5%20Otaru%20by%20Hoshino%20Resorts%2C%201%20Chome-6-31%20Ironai%2C%20Otaru%2C%20Hokkaido%20047-0031%2C%20Japan!3m2!1d43.198443499999996!2d141.0004366!4m5!1s0x5f0adb5f17e5e8f1%3A0x69548933b322be75!2sKiroro%2C%20Tokiwa%2C%20Akaigawa%2C%20Yoichi%20District%2C%20Hokkaido%20046-0571%2C%20Japan!3m2!1d43.067704299999995!2d140.98959539999998!5e0!3m2!1sen!2sau!4v1770545957901!5m2!1sen!2sau",
+        "website": "https://www.kiroro.co.jp/",
+        "notes": ""
+    },{
+        "id": 25,
+        "name": "Kids Ski Lesson at Kiroro Ski Restort",
+        "google_map": "https://maps.app.goo.gl/ksRcmoQYneQUJDBg6",
+        "google_map_direction": "https://www.google.com/maps/embed?pb=!1m28!1m12!1m3!1d93172.5417384935!2d140.9042381130299!3d43.13304773740005!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m13!3e0!4m5!1s0x5f0ae14f29e569b7%3A0xfdf531a755effd03!2sOMO5%20Otaru%20by%20Hoshino%20Resorts%2C%201%20Chome-6-31%20Ironai%2C%20Otaru%2C%20Hokkaido%20047-0031%2C%20Japan!3m2!1d43.198443499999996!2d141.0004366!4m5!1s0x5f0adb5f17e5e8f1%3A0x69548933b322be75!2sKiroro%2C%20Tokiwa%2C%20Akaigawa%2C%20Yoichi%20District%2C%20Hokkaido%20046-0571%2C%20Japan!3m2!1d43.067704299999995!2d140.98959539999998!5e0!3m2!1sen!2sau!4v1770545957901!5m2!1sen!2sau",
+        "website": "https://www.kiroro.co.jp/",
+        "start_datetime": "2026-02-26T10:00:00+09:00", 
+        "notes": "Starts at 10:00AM"
+    },{
+        "id": 26,
+        "name": "Otaru Steam Clock",
+        "google_map": "https://maps.app.goo.gl/xjsaFwp5AWHBvPFY8",
+        "google_map_direction": "https://www.google.com/maps/embed?pb=!1m24!1m8!1m3!1d2908.7017465060712!2d141.00085300975647!3d43.19476860726675!3m2!1i1024!2i768!4f13.1!4m13!3e2!4m5!1s0x5f0ae14f29e569b7%3A0xfdf531a755effd03!2sOMO5%20Otaru%20by%20Hoshino%20Resorts%2C%201%20Chome-6-31%20Ironai%2C%20Otaru%2C%20Hokkaido%20047-0031%2C%20Japan!3m2!1d43.198443499999996!2d141.0004366!4m5!1s0x5f0ae05af64c3c0f%3A0x4311ab7ac684dc76!2sOtaru%20Steam%20Clock%2C%204%20Sumiyoshicho%2C%20Otaru%2C%20Hokkaido%20047-0015%2C%20Japan!3m2!1d43.1906621!2d141.00766579999998!5e0!3m2!1sen!2sau!4v1770803559875!5m2!1sen!2sau",
+        "website": "",
+        "start_datetime": "", 
+        "notes": ""
+    },{
+        "id": 27,
+        "name": "O-Spa",
+        "google_map": "https://maps.app.goo.gl/6RCiCad4Mv3TLnBL9",
+        "google_map_direction": "https://www.google.com/maps/embed?pb=!1m28!1m12!1m3!1d5817.568324598494!2d141.00319995113367!3d43.19303948451068!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m13!3e2!4m5!1s0x5f0ae14f29e569b7%3A0xfdf531a755effd03!2sOMO5%20Otaru%20by%20Hoshino%20Resorts%2C%201%20Chome-6-31%20Ironai%2C%20Otaru%2C%20Hokkaido%20047-0031%2C%20Japan!3m2!1d43.198443499999996!2d141.0004366!4m5!1s0x5f0ae05d2b1fdbed%3A0x3eb70f41bd762f18!2sO-Spa%2C%207-12%20Chikko%2C%20Otaru%2C%20Hokkaido%20047-0008%2C%20Japan!3m2!1d43.187784799999996!2d141.0163163!5e0!3m2!1sen!2sau!4v1771499243622!5m2!1sen!2sau",
+        "website": "http://www.otaruspa.com/",
+        "start_datetime": "",
+        "distance": "2.00 km",
+        "notes": "Spa Onsen 5 min drive / 28 min walk"
+    },{
+        "id": 28,
+        "name": "Tanaka Sake Brewery, Kikkogura / Tanaka Sake Brewing Co., Ltd.",
+        "google_map": "https://maps.app.goo.gl/mnjHvpQbu6uKXTa96",
+        "google_map_direction": "",
+        "website": "http://www.tanakashuzo.com/",
+        "start_datetime": "", 
+        "notes": ""
+    },{
+        "id": 27,
+        "name": "Alpen",
+        "google_map": "https://maps.app.goo.gl/Jnn3xdvtLcjDtnZP9",
+        "google_map_direction": "",
+        "website": "https://store.alpen-group.jp/Form/RealShop/ShopDetail.aspx?rsid=0641",
+        "start_datetime": "", 
+        "notes": "sport shop"
+    },{
+        "id": 28,
+        "name": "PRONO",
+        "google_map": "https://maps.app.goo.gl/mKTFwRGF6mmkxFcaA",
+        "google_map_direction": "",
+        "website": "https://www.hamure.co.jp/store_prono/otaru",
+        "start_datetime": "", 
+        "notes": "sport shop"
+    },{
+        "id": 29,
+        "name": "NOTHERN PACIFIC",
+        "google_map": "https://maps.app.goo.gl/Qc1rCvXTTiEzdqVA6",
+        "google_map_direction": "",
+        "website": "http://www.goldwin.co.jp/tnf/",
+        "start_datetime": "", 
+        "notes": "Outdoor sport shop"
+    },{
+        "id": 30,
+        "name": "Wing Bay Otaru / Aeon Mall",
+        "google_map": "https://maps.app.goo.gl/zkCECjZY9TJHvwHv5",
+        "google_map_direction": "",
+        "website": "http://www.wingbay-otaru.co.jp/",
+        "start_datetime": "", 
+        "notes": "Shopping mall"
+    },{
+        "id": 31,
+        "name": "Pokémon Center Sapporo",
+        "google_map": "https://maps.app.goo.gl/zdj9jF461KBqTmAZ8",
+        "google_map_direction": "https://www.google.com/maps/embed?pb=!1m28!1m12!1m3!1d186655.791502072!2d141.15166435151968!3d43.03097892700917!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m13!3e3!4m5!1s0x5f0ae14f29e569b7%3A0xfdf531a755effd03!2sOMO5%20Otaru%20by%20Hoshino%20Resorts%2C%201%20Chome-6-31%20Ironai%2C%20Otaru%2C%20Hokkaido%20047-0031%2C%20Japan!3m2!1d43.198443499999996!2d141.0004366!4m5!1s0x5f0b2974ffffffff%3A0x72c981d67158e801!2zUG9rw6ltb24gQ2VudGVyIFNhcHBvcm8sIOWkp-S4uOacreW5jOW6lyA4RiA0IENob21lLTcgS2l0YSA1IEpvbmlzaGksIENodW8gV2FyZCwgU2FwcG9ybywgSG9ra2FpZG8gMDYwLTAwMDUsIEphcGFu!3m2!1d43.0674691!2d141.3492665!5e0!3m2!1sen!2sau!4v1770899537115!5m2!1sen!2sau",
+        "website": "https://www.pokemon.co.jp/shop/pokecen/sapporo/",
+        "start_datetime": "", 
+        "notes": "Shopping mall"
+    },{
+        "id": 32,
+        "name": "Sapporo JR Tower Observatory T38",
+        "google_map": "https://maps.app.goo.gl/EuwNuoJHLgbj5XNP8",
+        "google_map_direction": "",
+        "website": "",
+        "start_datetime": "", 
+        "notes": "Observatory"
+    },{
+        "id": 33,
+        "name": "Sapporo Science Center",
+        "google_map": "https://maps.app.goo.gl/1wrEzjoucHpsRNc28",
+        "google_map_direction": "",
+        "website": "",
+        "start_datetime": "", 
+        "notes": "Observatory"
+    }
+]
+}

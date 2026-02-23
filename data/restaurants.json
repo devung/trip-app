@@ -1,0 +1,189 @@
+{
+  "restaurants": [
+    {
+        "id": 1,
+        "name": "Naruto Honten",
+        "google_map": "https://maps.app.goo.gl/7mZjvSeQa7pwhK5LA",
+        "google_map_direction": "https://www.google.com/maps/embed?pb=!1m28!1m12!1m3!1d2908.4738368685526!2d140.99524642745612!3d43.1995499711274!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m13!3e2!4m5!1s0x5f0ae14f29e569b7%3A0xfdf531a755effd03!2sOMO5%20Otaru%20by%20Hoshino%20Resorts%2C%201%20Chome-6-31%20Ironai%2C%20Otaru%2C%20Hokkaido%20047-0031%2C%20Japan!3m2!1d43.198443499999996!2d141.0004366!4m5!1s0x5f0ae1ad765aaaab%3A0x7b75770d98720274!2sNaruto%20Main%20Shop%2C%203%20Chome-16-13%20Inaho%2C%20Otaru%2C%20Hokkaido%20047-0032%2C%20Japan!3m2!1d43.200376999999996!2d140.99510999999998!5e0!3m2!1sen!2sau!4v1769835429443!5m2!1sen!2sau",
+        "website": "http://otaru-naruto.jp/",
+        "notes": "Fried Chicken"
+    },{
+        "id": 2,
+        "name": "Unga Ya",
+        "google_map": "https://maps.app.goo.gl/6zfnmC8M3uQgYkNo6",
+        "google_map_direction": "https://www.google.com/maps/embed?pb=!1m28!1m12!1m3!1d2908.5602504886156!2d140.9989943272926!3d43.19773713176804!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m13!3e2!4m5!1s0x5f0ae14f29e569b7%3A0xfdf531a755effd03!2sOMO5%20Otaru%20by%20Hoshino%20Resorts%2C%201%20Chome-6-31%20Ironai%2C%20Otaru%2C%20Hokkaido%20047-0031%2C%20Japan!3m2!1d43.198443499999996!2d141.0004366!4m5!1s0x5f0ae04d91f1d383%3A0xfac9269cab13fef9!2sUngaya%2C%201%20Chome-1-12%20Ironai%2C%20Otaru%2C%20Hokkaido%20047-0031%2C%20Japan!3m2!1d43.197367!2d141.00272099999998!5e0!3m2!1sen!2sau!4v1769860905997!5m2!1sen!2sau",
+        "website": "https://otaru-denuki.com/en/shop/ungaya/",
+        "notes": "Pork Bun (150g) 350yen /uOtaru Chicken Curry Bun 400yen /uCrab Meat Bun (110g) 500yen /uLamb Bun (110g) 400yen /uImomochi (Sticky Ball) 300yen / 2 balls /uHokkaido Potato with Butter 300yen"
+    },{
+        "id": 3,
+        "name": "Sawawa Matcha Sweets Shop",
+        "google_map": "https://maps.app.goo.gl/EkMpKmCsWMF5AVmJ9",
+        "google_map_direction": "https://www.google.com/maps/embed?pb=!1m28!1m12!1m3!1d2908.6385472074007!2d141.00086907745592!3d43.196094521127506!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m13!3e2!4m5!1s0x5f0ae14f29e569b7%3A0xfdf531a755effd03!2sOMO5%20Otaru%20by%20Hoshino%20Resorts%2C%201%20Chome-6-31%20Ironai%2C%20Otaru%2C%20Hokkaido%20047-0031%2C%20Japan!3m2!1d43.198443499999996!2d141.0004366!4m5!1s0x5f0ae050234affff%3A0x84800efe8d40e31a!2sMatcha%20Sweets%20Shop%20SAWAWA%20Otaru%2C%204-14%20Sakaimachi%2C%20Otaru%2C%20Hokkaido%20047-0027%2C%20Japan!3m2!1d43.193646799999996!2d141.00639329999998!5e0!3m2!1sen!2sau!4v1769861442048!5m2!1sen!2sau",
+        "website": "https://www.tripadvisor.com/Restaurant_Review-g298153-d13936541-Reviews-Sawawa_Otaru-Otaru_Hokkaido.html",
+        "notes": "Matcha Ice Cream"
+    },{
+        "id": 4,
+        "name": "Coffee House Chaff",
+        "google_map": "https://maps.app.goo.gl/Ht4R297W8yBhUW427",
+        "google_map_direction": "https://www.google.com/maps/embed?pb=!1m28!1m12!1m3!1d1454.2369179181605!2d140.9973799392003!3d43.19954999278183!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m13!3e2!4m5!1s0x5f0ae14f29e569b7%3A0xfdf531a755effd03!2sOMO5%20Otaru%20by%20Hoshino%20Resorts%2C%201%20Chome-6-31%20Ironai%2C%20Otaru%2C%20Hokkaido%20047-0031%2C%20Japan!3m2!1d43.198443499999996!2d141.0004366!4m5!1s0x5f0ae1ad61f6b9d9%3A0xf309db169b1f468!2zQ29mZmVlIEhvdXNlIENIQUZGLCBKYXBhbiwg44CSMDQ3LTAwMzIgSG9ra2FpZG8sIE90YXJ1LCBJbmFobywgMyBDaG9tZeKIkjEx4oiSMSDlsI_mqL3kuK3lpK7luILloLTjg5Pjg6sg77yR5qOf!3m2!1d43.2001609!2d140.9967863!5e0!3m2!1sen!2sau!4v1769862015992!5m2!1sen!2sau",
+        "website": "https://www.tripadvisor.com/Restaurant_Review-g298153-d14743092-Reviews-Coffee_House_Chaff-Otaru_Hokkaido.html",
+        "notes": "Coffee"
+    },{
+        "id": 5,
+        "name": "Soup Curry Daruo",
+        "google_map": "https://maps.app.goo.gl/p5XDLVPkCE1yPvp86",
+        "google_map_direction": "https://www.google.com/maps/embed?pb=!1m28!1m12!1m3!1d1454.2722816696428!2d140.99673320043829!3d43.19806623120686!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m13!3e2!4m5!1s0x5f0ae14f29e569b7%3A0xfdf531a755effd03!2sOMO5%20Otaru%20by%20Hoshino%20Resorts%2C%201%20Chome-6-31%20Ironai%2C%20Otaru%2C%20Hokkaido%20047-0031%2C%20Japan!3m2!1d43.198443499999996!2d141.0004366!4m5!1s0x5f0ae19e63e18567%3A0x9d5344d22d8c03ae!2zU291cCBDdXJyeSBEYXJ1bywgSmFwYW4sIOOAkjA0Ny0wMDMyIEhva2thaWRvLCBPdGFydSwgSW5haG8sIDMgQ2hvbWXiiJIz4oiSMSDlsI/mqL3jgrDjg6rjg7zjg7Pjg5vjg4bjg6sg5Yil6aSo77yRRg!3m2!1d43.199013799999996!2d140.9968453!5e0!3m2!1sen!2sau!4v1769862375000!5m2!1sen!2sau",
+        "website": "https://www.instagram.com/take.daruo",
+        "notes": "Soup Curry"
+    },{
+        "id": 6,
+        "name": "COTARU",
+        "google_map": "https://maps.app.goo.gl/wYYxBadJThWSx47X8",
+        "google_map_direction": "https://www.google.com/maps/embed?pb=!1m28!1m12!1m3!1d1454.251546062147!2d140.99789963920048!3d43.19893624278187!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m13!3e2!4m5!1s0x5f0ae14f29e569b7%3A0xfdf531a755effd03!2sOMO5%20Otaru%20by%20Hoshino%20Resorts%2C%201%20Chome-6-31%20Ironai%2C%20Otaru%2C%20Hokkaido%20047-0031%2C%20Japan!3m2!1d43.198443499999996!2d141.0004366!4m5!1s0x5f0ae1104f2bd163%3A0x61326d24e8350b51!2zQ09UQVJV5pys5bqXLCBKYXBhbiwg44CSMDQ3LTAwMzIgSG9ra2FpZG8sIE90YXJ1LCBJbmFobywgMyBDaG9tZeKIkjHiiJIx!3m2!1d43.1991744!2d140.9978257!5e0!3m2!1sen!2sau!4v1769862539574!5m2!1sen!2sau",
+        "website": "https://www.cotaru.co/",
+        "notes": "Soup Curry"
+    },{
+        "id": 7,
+        "name": "FreeLance",
+        "google_map": "https://maps.app.goo.gl/EcNH9nKD1GDbJD7t9",
+        "google_map_direction": "https://www.google.com/maps/embed?pb=!1m28!1m12!1m3!1d1454.2366056903768!2d140.99811253916258!3d43.19956309278181!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m13!3e2!4m5!1s0x5f0ae14f29e569b7%3A0xfdf531a755effd03!2sOMO5%20Otaru%20by%20Hoshino%20Resorts%2C%201%20Chome-6-31%20Ironai%2C%20Otaru%2C%20Hokkaido%20047-0031%2C%20Japan!3m2!1d43.198443499999996!2d141.0004366!4m5!1s0x5f0ae1b294ce1093%3A0xec296334382fb651!2sFreeLance%2C%202%20Chome-9-5%20Ironai%2C%20Otaru%2C%20Hokkaido%20047-0031%2C%20Japan!3m2!1d43.2006921!2d140.9983559!5e0!3m2!1sen!2sau!4v1769862667455!5m2!1sen!2sau",
+        "website": "http://www10.plala.or.jp/free-lance/",
+        "notes": "Coffee and Chocolate"
+    },{
+        "id": 8,
+        "name": "Isezushi",
+        "google_map": "https://maps.app.goo.gl/RAri3TV59kd5P9Bq6",
+        "google_map_direction": "https://www.google.com/maps/embed?pb=!1m28!1m12!1m3!1d864.6916419962544!2d140.99506815095182!3d43.1997477676026!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m13!3e2!4m5!1s0x5f0ae14f29e569b7%3A0xfdf531a755effd03!2sOMO5%20Otaru%20by%20Hoshino%20Resorts%2C%201%20Chome-6-31%20Ironai%2C%20Otaru%2C%20Hokkaido%20047-0031%2C%20Japan!3m2!1d43.198443499999996!2d141.0004366!4m5!1s0x5f0ae1ad820b2659%3A0x40ae172fcc2430ff!2sIsezushi%2C%203%20Chome-15-3%20Inaho%2C%20Otaru%2C%20Hokkaido%20047-0032%2C%20Japan!3m2!1d43.2005779!2d140.9954235!5e0!3m2!1sen!2sau!4v1769862821932!5m2!1sen!2sau",
+        "website": "http://www.isezushi.com/",
+        "notes": "Sushi"
+    },{
+        "id": 9,
+        "name": "Yabuhan Soba",
+        "google_map": "https://maps.app.goo.gl/Btk1KcgZvdqc5BaL7",
+        "google_map_direction": "https://www.google.com/maps/embed?pb=!1m28!1m12!1m3!1d864.6916419962544!2d140.99506815095182!3d43.1997477676026!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m13!3e2!4m5!1s0x5f0ae14f29e569b7%3A0xfdf531a755effd03!2sOMO5%20Otaru%20by%20Hoshino%20Resorts%2C%201%20Chome-6-31%20Ironai%2C%20Otaru%2C%20Hokkaido%20047-0031%2C%20Japan!3m2!1d43.198443499999996!2d141.0004366!4m5!1s0x5f0ae1ad820b2659%3A0x40ae172fcc2430ff!2sIsezushi%2C%203%20Chome-15-3%20Inaho%2C%20Otaru%2C%20Hokkaido%20047-0032%2C%20Japan!3m2!1d43.2005779!2d140.9954235!5e0!3m2!1sen!2sau!4v1769862821932!5m2!1sen!2sau",
+        "website": "https://www.yabuhan.co.jp/",
+        "distance": "0.55 km",
+        "notes": "Soba"
+    },{
+        "id": 10,
+        "name": "Otaru Beer",
+        "google_map": "https://maps.app.goo.gl/mG9jhHLhRJx3C15M7",
+        "google_map_direction": "https://www.google.com/maps/embed?pb=!1m28!1m12!1m3!1d864.6916419962544!2d140.99506815095182!3d43.1997477676026!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m13!3e2!4m5!1s0x5f0ae14f29e569b7%3A0xfdf531a755effd03!2sOMO5%20Otaru%20by%20Hoshino%20Resorts%2C%201%20Chome-6-31%20Ironai%2C%20Otaru%2C%20Hokkaido%20047-0031%2C%20Japan!3m2!1d43.198443499999996!2d141.0004366!4m5!1s0x5f0ae1ad820b2659%3A0x40ae172fcc2430ff!2sIsezushi%2C%203%20Chome-15-3%20Inaho%2C%20Otaru%2C%20Hokkaido%20047-0032%2C%20Japan!3m2!1d43.2005779!2d140.9954235!5e0!3m2!1sen!2sau!4v1769862821932!5m2!1sen!2sau",
+        "website": "http://www.otarubeer.com/",
+        "notes": "Beer"
+    },{
+        "id": 11,
+        "name": "Menya Unga",
+        "google_map": "https://maps.app.goo.gl/nJGbhos5MZ1MYUWK8",
+        "google_map_direction": "",
+        "website": "https://www.hotpepper.jp/strJ004444239/yoyaku/?vos=othpporgzzzzx00000001",
+        "notes": "Ramen"
+    },{
+        "id": 12,
+        "name": "Otaru Ezoya",
+        "google_map": "https://maps.app.goo.gl/5daSjvso2L4AHkBC9",
+        "google_map_direction": "",
+        "website": "https://www.otaruezoya.com/",
+        "notes": "Sea Food"
+    },{
+        "id": 13,
+        "name": "yakiniku Otaru Gyukaku -Beef BBQ",
+        "google_map": "https://maps.app.goo.gl/2aET7qwgc8F6vRrZA",
+        "google_map_direction": "https://www.google.com/maps/embed?pb=!1m28!1m12!1m3!1d1454.287447765682!2d141.00109253920033!3d43.1974298927819!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m13!3e2!4m5!1s0x5f0ae14f29e569b7%3A0xfdf531a755effd03!2sOMO5%20Otaru%20by%20Hoshino%20Resorts%2C%201%20Chome-6-31%20Ironai%2C%20Otaru%2C%20Hokkaido%20047-0031%2C%20Japan!3m2!1d43.198443499999996!2d141.0004366!4m5!1s0x5f0ae1154c3f81fb%3A0x7ac4ee3af25bc8f1!2syakiniku%20Otaru%20Gyukaku%20-Beef%20BBQ%20-Otaru%20Branch%2C%201-5%20Sakaimachi%2C%20Otaru%2C%20Hokkaido%20047-0027%2C%20Japan!3m2!1d43.1965259!2d141.004064!5e0!3m2!1sen!2sau!4v1771500879714!5m2!1sen!2sau",
+        "website": "https://www.gyukaku.ne.jp/menu/",
+        "distance": "0.45 km",
+        "notes": "Yakiniku (BBQ) - 7 min walk"
+    },{
+        "id": 14,
+        "name": "Kiroro Ski Restort",
+        "google_map": "https://maps.app.goo.gl/ksRcmoQYneQUJDBg6",
+        "google_map_direction": "https://www.google.com/maps/embed?pb=!1m28!1m12!1m3!1d93172.5417384935!2d140.9042381130299!3d43.13304773740005!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m13!3e0!4m5!1s0x5f0ae14f29e569b7%3A0xfdf531a755effd03!2sOMO5%20Otaru%20by%20Hoshino%20Resorts%2C%201%20Chome-6-31%20Ironai%2C%20Otaru%2C%20Hokkaido%20047-0031%2C%20Japan!3m2!1d43.198443499999996!2d141.0004366!4m5!1s0x5f0adb5f17e5e8f1%3A0x69548933b322be75!2sKiroro%2C%20Tokiwa%2C%20Akaigawa%2C%20Yoichi%20District%2C%20Hokkaido%20046-0571%2C%20Japan!3m2!1d43.067704299999995!2d140.98959539999998!5e0!3m2!1sen!2sau!4v1770545957901!5m2!1sen!2sau",
+        "website": "https://www.kiroro.co.jp/dining/",
+        "notes": "BRASSERIE AKAIGAWA, CAFETERIA LUMIERE, THE LOUNGE, PREMIUM, YUKASHI ALPINE BISTRO, CAFE LE LIFT, WDC WAFFLE SHOP, PIZZERIA AKAIGAWA, CAFE CREST"
+    },{
+        "id": 15,
+        "name": "Ramen Tokaiya",
+        "google_map": "https://maps.app.goo.gl/qUh5Y4NesSTS8u22A",
+        "google_map_direction": "https://www.google.com/maps/embed?pb=!1m28!1m12!1m3!1d2908.5000114304626!2d140.99559217745607!3d43.19900087112739!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m13!3e2!4m5!1s0x5f0ae14f29e569b7%3A0xfdf531a755effd03!2sOMO5%20Otaru%20by%20Hoshino%20Resorts%2C%201%20Chome-6-31%20Ironai%2C%20Otaru%2C%20Hokkaido%20047-0031%2C%20Japan!3m2!1d43.198443499999996!2d141.0004366!4m5!1s0x5f0ae1ad2fded2e1%3A0x3a99af461c8ffa4e!2sRamen%20Tokaiya%2C%203%20Chome-7-14%20Inaho%2C%20Otaru%2C%20Hokkaido%20047-0032%2C%20Japan!3m2!1d43.1986779!2d140.9957599!5e0!3m2!1sen!2sau!4v1770547438789!5m2!1sen!2sau",
+        "website": "",
+        "notes": "Ramen"
+    },{
+        "id": 16,
+        "name": "Wagyu Kurosawa Main Store",
+        "google_map": "https://maps.app.goo.gl/tKRzJc7RVSHsT9aB8",
+        "google_map_direction": "https://www.google.com/maps/embed?pb=!1m28!1m12!1m3!1d2908.5888270544333!2d140.9981491774561!3d43.19713762112757!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m13!3e2!4m5!1s0x5f0ae14f29e569b7%3A0xfdf531a755effd03!2sOMO5%20Otaru%20by%20Hoshino%20Resorts%2C%201%20Chome-6-31%20Ironai%2C%20Otaru%2C%20Hokkaido%20047-0031%2C%20Japan!3m2!1d43.198443499999996!2d141.0004366!4m5!1s0x5f0ae13d9ea5ad27%3A0x4ae4ad21f551b8ce!2sWagyu%20Kurosawa%20Main%20Store%2C%201%20Chome-11-10%20Ironai%2C%20Otaru%2C%20Hokkaido%20047-0031%2C%20Japan!3m2!1d43.1958524!2d141.0000212!5e0!3m2!1sen!2sau!4v1770666179380!5m2!1sen!2sau",
+        "website": "https://wagyu-kurosawa.com/",
+        "notes": "Ramen"
+    },{
+        "id": 17,
+        "name": "CoCo Ichibanya Otaru Arihorocho",
+        "google_map": "https://maps.app.goo.gl/5tmstsLeSvxKmhv79",
+        "google_map_direction": "https://www.google.com/maps/embed?pb=!1m28!1m12!1m3!1d5817.522177471433!2d141.0001220011338!3d43.19352358451055!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m13!3e2!4m5!1s0x5f0ae14f29e569b7%3A0xfdf531a755effd03!2sOMO5%20Otaru%20by%20Hoshino%20Resorts%2C%201%20Chome-6-31%20Ironai%2C%20Otaru%2C%20Hokkaido%20047-0031%2C%20Japan!3m2!1d43.198443499999996!2d141.0004366!4m5!1s0x5f0ae05b84724d6b%3A0x9a278240583c6eb9!2sCoCo%20Ichibanya%20Otaru%20Arihorocho%2C%202-12%20Arihorocho%2C%20Otaru%2C%20Hokkaido%20047-0006%2C%20Japan!3m2!1d43.188608599999995!2d141.010103!5e0!3m2!1sen!2sau!4v1770804485416!5m2!1sen!2sau",
+        "website": "https://tenpo.ichibanya.co.jp/map/1704/",
+        "notes": "Curry"
+    },{
+        "id": 18,
+        "name": "Wine Bistro Katabami",
+        "google_map": "https://maps.app.goo.gl/jxpA2r8XkVDr4F2m8",
+        "google_map_direction": "https://www.google.com/maps/embed?pb=!1m28!1m12!1m3!1d1454.294548859849!2d140.99738783920046!3d43.19713194278189!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m13!3e2!4m5!1s0x5f0ae14f29e569b7%3A0xfdf531a755effd03!2sOMO5%20Otaru%20by%20Hoshino%20Resorts%2C%201%20Chome-6-31%20Ironai%2C%20Otaru%2C%20Hokkaido%20047-0031%2C%20Japan!3m2!1d43.198443499999996!2d141.0004366!4m5!1s0x5f0ae053a015ab69%3A0x730413711af4a0e8!2zV2luZSBCaXN0cm8gS2F0YWJhbWksIEphcGFuLCDjgJIwNDctMDAzMiBIb2trYWlkbywgT3RhcnUsIEluYWhvLCAyIENob21l4oiSMTbiiJI2!3m2!1d43.1958251!2d140.9967148!5e0!3m2!1sen!2sau!4v1770805388911!5m2!1sen!2sau",
+        "website": "https://www.facebook.com/katabami.otaru/",
+        "notes": "Bistro"
+    },{
+        "id": 19,
+        "name": "Soup Curry Okushiba Store Ekimae Soseiji",
+        "google_map": "https://maps.app.goo.gl/5UhaFMzNUywqHxDe6",
+        "google_map_direction": "https://www.google.com/maps/embed?pb=!1m28!1m12!1m3!1d1457.3713845044647!2d141.35143028919936!3d43.067877342784!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m13!3e3!4m5!1s0x5f0b290b32cccbcd%3A0x24105bea8a06f2d2!2sEast%20Gate%20JR%20Ticket%20Counter%2C%202%20Chome%20Kita%206%20Jonishi%2C%20Kita%20Ward%2C%20Sapporo%2C%20Hokkaido%20060-0806%2C%20Japan!3m2!1d43.0688499!2d141.351115!4m5!1s0x5f0b29744597c19f%3A0xd3b0e5710bbb4d38!2zU291cCBDdXJyeSBPa3VzaGliYSBTdG9yZSBFa2ltYWUgU29zZWlqaSwg44OR44O844Or44K_44Km44OzIOODm-OCr-ODrOODs-ODk-ODqyBCMUYgMSBDaG9tZSBLaXRhIDQgSm9uaXNoaSwgQ2h1byBXYXJkLCBTYXBwb3JvLCBIb2trYWlkbyAwNjAtMDAwNCwgSmFwYW4!3m2!1d43.0667859!2d141.35433899999998!5e0!3m2!1sen!2sau!4v1770901473041!5m2!1sen!2sau",
+        "website": "https://okushiba.net/soseiji/",
+        "notes": "Bistro"
+    },{
+        "id": 20,
+        "name": "Saizeriya Sapporo Station North Gate",
+        "google_map": "https://maps.app.goo.gl/GKcADefN3dmyuRfbA",
+        "google_map_direction": "https://www.google.com/maps/embed?pb=!1m28!1m12!1m3!1d2914.684782611083!2d141.34834172745198!3d43.06909677113584!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m13!3e3!4m5!1s0x5f0b295767f4763b%3A0x705fdd1e625dbd22!2sSapporo%20Station%20West%20Gate%20JR%20Ticket%20Counter%2C%204%20Chome%20Kita%206%20Jonishi%2C%20Kita%20Ward%2C%20Sapporo%2C%20Hokkaido%20060-0806%2C%20Japan!3m2!1d43.068312999999996!2d141.3499496!4m5!1s0x5f0b290b6aeb79d5%3A0x9d866777187595df!2sSaizeriya%20Sapporo%20Station%20North%20Gate%2C%20%E6%9C%AD%E5%B9%8C%E5%8C%97%E3%83%93%E3%83%AB%20B1F%202%20Chome-8-1%20Kita%207%20Jonishi%2C%20Kita%20Ward%2C%20Sapporo%2C%20Hokkaido%20060-0807%2C%20Japan!3m2!1d43.0697002!2d141.3518196!5e0!3m2!1sen!2sau!4v1770901782667!5m2!1sen!2sau",
+        "website": "https://shop.saizeriya.co.jp/sz_restaurant/spot/detail?code=1083",
+        "notes": "Family / Pizza"
+    },{
+        "id": 21,
+        "name": "Soup Curry GARAKU Sapporo Main Restaurant",
+        "google_map": "https://maps.app.goo.gl/gNKB9WQ8k1FDAmHt6",
+        "google_map_direction": "https://www.google.com/maps/embed?pb=!1m28!1m12!1m3!1d2914.684782611083!2d141.34834172745198!3d43.06909677113584!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m13!3e3!4m5!1s0x5f0b295767f4763b%3A0x705fdd1e625dbd22!2sSapporo%20Station%20West%20Gate%20JR%20Ticket%20Counter%2C%204%20Chome%20Kita%206%20Jonishi%2C%20Kita%20Ward%2C%20Sapporo%2C%20Hokkaido%20060-0806%2C%20Japan!3m2!1d43.068312999999996!2d141.3499496!4m5!1s0x5f0b290b6aeb79d5%3A0x9d866777187595df!2sSaizeriya%20Sapporo%20Station%20North%20Gate%2C%20%E6%9C%AD%E5%B9%8C%E5%8C%97%E3%83%93%E3%83%AB%20B1F%202%20Chome-8-1%20Kita%207%20Jonishi%2C%20Kita%20Ward%2C%20Sapporo%2C%20Hokkaido%20060-0807%2C%20Japan!3m2!1d43.0697002!2d141.3518196!5e0!3m2!1sen!2sau!4v1770901782667!5m2!1sen!2sau",
+        "website": "http://www.s-garaku.com/",
+        "distance": "1.5 km",
+        "notes": "Family / Pizza, 22min walk"
+    },{
+        "id": 22,
+        "name": "Sankaku Market",
+        "google_map": "https://maps.app.goo.gl/bcv6Be7rXbfHxhhm7",
+        "google_map_direction": "https://www.google.com/maps/embed?pb=!1m28!1m12!1m3!1d2908.4888833416835!2d140.99465457745617!3d43.19923432112721!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m13!3e2!4m5!1s0x5f0ae14f29e569b7%3A0xfdf531a755effd03!2sOMO5%20Otaru%20by%20Hoshino%20Resorts%2C%201%20Chome-6-31%20Ironai%2C%20Otaru%2C%20Hokkaido%20047-0031%2C%20Japan!3m2!1d43.198443499999996!2d141.0004366!4m5!1s0x5f0ae1acdc5d6be7%3A0xfdb67ce7ef454872!2zU2Fua2FrdSBNYXJrZXQsIOS4ieinkuW4guWgtOWGhSAzIENob21lLTEwLTE2IEluYWhvLCBPdGFydSwgSG9ra2FpZG8gMDQ3LTAwMzIsIEphcGFu!3m2!1d43.199035599999995!2d140.99392699999999!5e0!3m2!1sen!2sau!4v1771497812619!5m2!1sen!2sau",
+        "website": "http://otaru-sankaku.com/access.html",
+        "distance": "0.75 km",
+        "notes": "Sea Food, 11min walk"
+    },{
+        "id": 23,
+        "name": "Donburi Chaya",
+        "google_map": "https://maps.app.goo.gl/UnLWPXbwMDLo22kH6",
+        "google_map_direction": "https://www.google.com/maps/embed?pb=!1m28!1m12!1m3!1d1454.2987911460393!2d141.00102483920037!3d43.19695394278192!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m13!3e2!4m5!1s0x5f0ae14f29e569b7%3A0xfdf531a755effd03!2sOMO5%20Otaru%20by%20Hoshino%20Resorts%2C%201%20Chome-6-31%20Ironai%2C%20Otaru%2C%20Hokkaido%20047-0031%2C%20Japan!3m2!1d43.198443499999996!2d141.0004366!4m5!1s0x5f0ae04e1d537b99%3A0xf3adf62de66dc1fc!2sDonburi%20Chaya%2C%203-24%20Sakaimachi%2C%20Otaru%2C%20Hokkaido%20047-0027%2C%20Japan!3m2!1d43.1955788!2d141.0042193!5e0!3m2!1sen!2sau!4v1771498394447!5m2!1sen!2sau",
+        "website": "http://www.donburi.jp/",
+        "distance": "0.45 km",
+        "notes": "Sea Food, 6 min walk"
+    },
+    {
+        "id": 24,
+        "name": "Sapporo Kokusai Ski Resort",
+        "google_map": "https://maps.app.goo.gl/UjqEqGvU9icsnMbM7",
+        "google_map_direction": "https://www.google.com/maps/embed?pb=!1m28!1m12!1m3!1d93169.09779214894!2d140.96113021310487!3d43.13530823724796!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m13!3e0!4m5!1s0x5f0ae14f29e569b7%3A0xfdf531a755effd03!2sOMO5%20Otaru%20by%20Hoshino%20Resorts%2C%201%20Chome-6-31%20Ironai%2C%20Otaru%2C%20Hokkaido%20047-0031%2C%20Japan!3m2!1d43.198443499999996!2d141.0004366!4m5!1s0x5f0adbce3e252739%3A0xeab3b0f2ca4ec210!2zU2FwcG9ybyBLb2t1c2FpIFNraSBSZXNvcnQsIEphcGFuLCDjgJIwNjEtMjMwMSBIb2trYWlkbywgU2FwcG9ybywgTWluYW1pIFdhcmQsIErFjXphbmtlaSwgOTM355Wq5Zyw5YWI!3m2!1d43.0722253!2d141.0827825!5e0!3m2!1sen!2sau!4v1771500163793!5m2!1sen!2sau",
+        "website": "https://www.sapporo-kokusai.jp/",
+        "distance": "23.00 km",
+        "notes": "30 min drive"
+    },
+    {
+        "id": 25,
+        "name": "Otaru Aquarium",
+        "google_map": "https://maps.app.goo.gl/pinQBiQYb1bwXt4L7",
+        "google_map_direction": "https://www.google.com/maps/embed?pb=!1m28!1m12!1m3!1d23260.902250397936!2d140.9856714640267!3d43.21761040205501!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m13!3e0!4m5!1s0x5f0ae14f29e569b7%3A0xfdf531a755effd03!2sOMO5%20Otaru%20by%20Hoshino%20Resorts%2C%201%20Chome-6-31%20Ironai%2C%20Otaru%2C%20Hokkaido%20047-0031%2C%20Japan!3m2!1d43.198443499999996!2d141.0004366!4m5!1s0x5f0b1e053ca52a85%3A0x1b305a22d361451!2sOtaru%20Aquarium%2C%203%20Chome-303%20Shukutsu%2C%20Otaru%2C%20Hokkaido%20047-0047%2C%20Japan!3m2!1d43.2369305!2d141.0119143!5e0!3m2!1sen!2sau!4v1770804251199!5m2!1sen!2sau",
+        "website": "https://otaru-aq.jp/",
+        "distance": "5.5 km",
+        "notes": "15 min Drive"
+    }
+]
+}

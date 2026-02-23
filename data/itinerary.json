@@ -1,0 +1,312 @@
+{
+  "trip_name": "Otaru Japan 2026",
+  "accommodations": [
+    {
+      "id": 1,
+      "name": "OMO5 Otaru",
+      "state": "Hokkaido",
+      "County": "Japan",
+      "url": "https://hoshinoresorts.com/en/hotels/omo5otaru/",
+      "timezone": "Asia/Tokyo (JST)",
+      "checkin_datetime": "2026-02-25T15:00:00+09:00",
+      "checkout_datetime": "2026-03-07T11:00:00+09:00",
+      "booking_reference": "117ahr89bl",
+      "google_map": "https://maps.app.goo.gl/QsrHtAjJDrKnF3aU6",
+      "google_map_direction": "https://www.google.com/maps/embed?pb=!1m28!1m12!1m3!1d264352.7279684295!2d141.1219447542983!3d42.94218535139271!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m13!3e0!4m5!1s0x5f75206a5a2c11c3%3A0xdb0c53e305d95208!2sNew%20Chitose%20Airport%20Onsen%2C%20987-22%20Bibi%2C%20Chitose%2C%20Hokkaido%20066-0012%2C%20Japan!3m2!1d42.7880004!2d141.6804052!4m5!1s0x5f0ae14f29e569b7%3A0xfdf531a755effd03!2sOMO5%20Otaru%20by%20Hoshino%20Resorts%2C%201%20Chome-6-31%20Ironai%2C%20Otaru%2C%20Hokkaido%20047-0031%2C%20Japan!3m2!1d43.198443499999996!2d141.0004366!5e0!3m2!1sen!2sau!4v1770324960269!5m2!1sen!2sau",
+      "notes": ""
+    },
+    {
+      "id": 2,
+      "name": "Haneda Excel Hotel Tokyu",
+      "state": "Tokyo",
+      "County": "Japan",
+      "url": "https://haneda.hotel-metropolitan.com/",
+      "timezone": "Asia/Tokyo (JST)",
+      "checkin_datetime": "2026-03-07T14:00:00+09:00",
+      "checkout_datetime": "2026-03-08T11:00:00+09:00",
+      "booking_reference": "1167721681779563",
+      "google_map": "https://maps.app.goo.gl/jgWtzqZC3sMn3ZvL6",
+      "google_map_direction": "",
+      "notes": "Connected to Terminal 2 of Haneda International Airport"
+    }
+  ],
+  "day_plan": [
+    {
+      "date": "2026-02-25",
+      "description": "Arrive in Sapporo Chitose and drive to Otaru",
+      "travel": "Arrive at New Chitose Airport, pickup rental and drive",
+      "task": [
+        "Pickup rental car",
+        "Check in to accommodation"
+      ],
+      "food": {
+        "breakfast": 4,
+        "lunch": 2,
+        "Dinner": 1
+      },
+      "activity_ids": [
+        2,
+        3,
+        23
+      ]
+    },
+    {
+      "date": "2026-02-26",
+      "description": "Ski Day 1 - Kiroro Snow Resort",
+      "travel": "Drive from Otaru to Kiroro Snow Resort (~40 minutes) leave at ",
+      "task": [
+        "✅ Arrange ski rentals",
+        "✅ Arrange ski lessons for children"
+      ],
+      "food": {
+        "lunch": 14,
+        "dinner": 15
+      },
+      "activity_ids": [
+        24,
+        25
+      ]
+    },
+    {
+      "date": "2026-02-27",
+      "description": "Ski Day 2 - Kiroro Snow Resort",
+      "travel": "Drive from Otaru to Kiroro Snow Resort (~40 minutes)",
+      "food": {
+        "lunch": 14,
+        "dinner": 16
+      },
+      "activity_ids": [
+        24,
+        25
+      ]
+    },
+    {
+      "date": "2026-02-28",
+      "description": "Rest Day - Otaru Sightseeing",
+      "travel": "Local travel within Otaru",
+      "task": [
+        "Sightseeing and shopping"
+      ],
+      "food": {
+        "lunch": 17,
+        "others": [
+          3
+        ]
+      },
+      "activity_ids": [
+        8,
+        9,
+        10,
+        12,
+        26
+      ]
+    },
+    {
+      "date": "2026-03-01",
+      "description": "Rest Day - Sapporo Day Trip",
+      "travel": "Train from Otaru to Sapporo (~30 minutes)",
+      "task": [
+        "Purchase train tickets",
+        "Plan return schedule"
+      ],
+      "food": {
+        "lunch": 20,
+        "dinner": 21
+      },
+      "activity_ids": [
+        31,
+        13,
+        14,
+        15,
+        16,
+        32
+      ]
+    },
+    {
+      "date": "2026-03-02",
+      "description": "Ski Day 3 - Sapporo Kokusai Ski Resort",
+      "travel": "Drive from Otaru to Sapporo Kokusai Ski Resort (~30 minutes)",
+      "task": [
+        "Other Snow activities?"
+      ],
+      "food": {
+        "lunch": 24,
+        "dinner": 10
+      },
+      "activity_ids": [
+        20
+      ]
+    },
+    {
+      "date": "2026-03-03",
+      "description": "Rest Day - Otaru Canal",
+      "travel": "Drive from Otaru to Yoichi (~30 minutes)",
+      "task": [
+        "6.10pm Be at office near Chuo Bridge to pay + briefing"
+      ],
+      "food": {
+        "lunch": 22,
+        "dinner": 23
+      },
+      "activity_ids": [
+        1,
+        22
+      ]
+    },
+    {
+      "date": "2026-03-04",
+      "description": "Ski Day 4 - Sapporo Kokusai Ski Resort",
+      "travel": "Drive from Otaru to Sapporo Kokusai Ski Resort (~30 minutes)",
+      "task": [],
+      "food": {
+        "lunch": 24
+      },
+      "activity_ids": [
+        20
+      ]
+    },
+    {
+      "date": "2026-03-05",
+      "description": "Ski Day 5 - Kiroro Snow Resort",
+      "travel": "Drive from Otaru to Kiroro Snow Resort (~40 minutes)",
+      "food": {
+        "lunch": 14,
+        "dinner": 13
+      },
+      "activity_ids": [
+        24
+      ]
+    },
+    {
+      "date": "2026-03-06",
+      "description": "Rest day - Otaru",
+      "travel": "Otaru Aquarium",
+      "food": {
+        "lunch": 25,
+        "dinner": 9
+      },
+      "activity_ids": [
+        11
+      ]
+    },{
+      "date": "2026-03-07",
+      "description": "Last day, back to Australia",
+      "travel": "1.25 hr",
+      "food": {
+      },
+      "activity_ids": [
+        33
+      ]
+    }
+  ],
+  "transport": [
+    {
+      "from": "Sutherland, Australia",
+      "to": "Otaru, Japan",
+      "transit": [
+        {
+          "transport_type": "Taxi",
+          "from": "Home - Sutherland, Australia",
+          "to": "Sydney Airport (Kingsford Smith Airport) (SYD)",
+          "carrier_name": "Uber",
+          "carrier_id": "",
+          "pickup_datetime": "2026-02-24T18:15:00+11:00",
+          "arrival_datetime": "2026-02-24T18:45:00+11:00",
+          "booking_reference": "",
+          "notes": "",
+          "google_map": ""
+        },
+        {
+          "transport_type": "Plane",
+          "from": "Sydney Airport (Kingsford Smith Airport) (SYD)",
+          "to": "Haneda Airport (HND)",
+          "carrier_name": "ANA",
+          "carrier_id": "NH880",
+          "boarding_datetime": "2026-02-24T21:45:00+11:00",
+          "arrival_datetime": "2026-02-25T05:20:00+09:00",
+          "booking_reference": "ABY29849549",
+          "notes": "",
+          "google_map": ""
+        },
+        {
+          "transport_type": "Plane",
+          "from": "Haneda Airport (HND)",
+          "to": "New Chitose Airport (CTS)",
+          "carrier_name": "ANA",
+          "carrier_id": "NH4711",
+          "boarding_datetime": "2026-02-25T06:50:00+09:00",
+          "arrival_datetime": "2026-02-25T08:20:00+09:00",
+          "booking_reference": "ABY29849549",
+          "notes": "",
+          "google_map": ""
+        },
+        {
+          "transport_type": "Car",
+          "from": "New Chitose Airport (CTS)",
+          "to": "OMO5 Otaru, Hokkaido, Japan",
+          "carrier_name": "Time Car Rental",
+          "carrier_id": "",
+          "pickup_datetime": "2026-02-25T09:20:00+09:00",
+          "arrival_datetime": "2026-02-25T11:00:00+09:00",
+          "booking_reference": "",
+          "notes": "",
+          "google_map": ""
+        }
+      ]
+    },
+    {
+      "from": "Otaru, Japan",
+      "to": "Sutherland, Australia",
+      "transit": [
+        {
+          "transport_type": "Car",
+          "from": "OMO5 Otaru, Hokkaido, Japan",
+          "to": "New Chitose Airport (CTS)",
+          "carrier_name": "Time Car Rental",
+          "carrier_id": "",
+          "pickup_datetime": "2026-03-05T13:00:00+09:00",
+          "arrival_datetime": "2026-03-05T14:30:00+09:00",
+          "booking_reference": "",
+          "notes": "",
+          "google_map": ""
+        },
+        {
+          "transport_type": "Plane",
+          "from": "New Chitose Airport (CTS)",
+          "to": "Haneda Airport (HND)",
+          "carrier_name": "ANA",
+          "carrier_id": "NH988",
+          "boarding_datetime": "2026-03-07T21:35:00+09:00",
+          "arrival_datetime": "2026-03-07T23:25:00+09:00",
+          "booking_reference": "ABY29849549",
+          "notes": "",
+          "google_map": ""
+        },
+        {
+          "transport_type": "Plane",
+          "from": "Haneda Airport (HND)",
+          "to": "Sydney Airport (Kingsford Smith Airport) (SYD)",
+          "carrier_name": "ANA",
+          "carrier_id": "NH889",
+          "boarding_datetime": "2026-03-08T08:35:00+09:00",
+          "arrival_datetime": "2026-03-08T20:15:00+11:00",
+          "booking_reference": "ABY29849549",
+          "notes": "",
+          "google_map": ""
+        },
+        {
+          "transport_type": "Taxi",
+          "from": "Sydney Airport (Kingsford Smith Airport) (SYD)",
+          "to": "Home - Sutherland, Australia",
+          "carrier_name": "Uber",
+          "carrier_id": "",
+          "pickup_datetime": "2026-03-08T21:00:00+11:00",
+          "arrival_datetime": "2026-03-08T21:30:00+11:00",
+          "booking_reference": "",
+          "notes": "",
+          "google_map": ""
+        }
+      ]
+    }
+  ]
+}

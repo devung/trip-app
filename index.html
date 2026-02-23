@@ -1,0 +1,719 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
+  <title>Trip Itinerary - Otaru Japan 2026</title>
+  <link rel="stylesheet" href="styles.css?v=8">
+</head>
+<body>
+  <!-- Sidebar Navigation -->
+  <nav class="sidebar">
+    <a href="#" class="nav-item active" data-section="day-plan">
+      <span class="nav-icon">📅</span>
+      <span class="nav-label">Day Plan</span>
+    </a>
+    <a href="#" class="nav-item" data-section="transit">
+      <span class="nav-icon">✈️</span>
+      <span class="nav-label">Travel</span>
+    </a>
+    <a href="#" class="nav-item" data-section="accommodation">
+      <span class="nav-icon">🏨</span>
+      <span class="nav-label">Hotel</span>
+    </a>
+    <a href="#" class="nav-item" data-section="restaurants">
+      <span class="nav-icon">🍴</span>
+      <span class="nav-label">Food</span>
+    </a>
+    <a href="#" class="nav-item" data-section="activities">
+      <span class="nav-icon">🎯</span>
+      <span class="nav-label">Activities</span>
+    </a>
+  </nav>
+
+  <!-- Main Content -->
+  <div class="main-wrapper">
+    <header class="header">
+      <h1 id="tripTitle">Trip Itinerary</h1>
+    </header>
+
+    <main class="content">
+      <!-- Day Plan Section -->
+      <section id="day-plan" class="section active">
+        <h2 class="section-title">Day Plan</h2>
+        <div id="dayPlanContent" class="loading">Loading...</div>
+      </section>
+
+      <!-- Travel Section -->
+      <section id="transit" class="section">
+        <h2 class="section-title">Travel</h2>
+        <div id="transitContent" class="loading">Loading...</div>
+      </section>
+
+      <!-- Accommodation Section -->
+      <section id="accommodation" class="section">
+        <h2 class="section-title">Hotel</h2>
+        <div id="accommodationContent" class="loading">Loading...</div>
+      </section>
+
+      <!-- Restaurants Section -->
+      <section id="restaurants" class="section">
+        <h2 class="section-title">Restaurants</h2>
+        <div id="restaurantsContent" class="loading">Loading...</div>
+      </section>
+
+      <!-- Activities Section -->
+      <section id="activities" class="section">
+        <h2 class="section-title">Activities</h2>
+        <div id="activitiesContent" class="loading">Loading...</div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    // Navigation functionality
+    const navItems = document.querySelectorAll('.nav-item');
+    const sections = document.querySelectorAll('.section');
+
+    navItems.forEach(item => {
+      item.addEventListener('click', (e) => {
+        e.preventDefault();
+        
+        // Update active nav item
+        navItems.forEach(nav => nav.classList.remove('active'));
+        item.classList.add('active');
+
+        // Show corresponding section
+        const sectionId = item.getAttribute('data-section');
+        sections.forEach(section => {
+          section.classList.remove('active');
+        });
+        document.getElementById(sectionId).classList.add('active');
+      });
+    });
+
+    // Format date
+    function formatDate(dateStr) {
+      const date = new Date(dateStr);
+      return date.toLocaleDateString('en-US', { 
+        weekday: 'short', 
+        month: 'short', 
+        day: 'numeric' 
+      });
+    }
+
+    // Format datetime - shows time in the timezone of the location
+    function formatDateTime(dateStr) {
+      if (!dateStr) return 'TBD';
+      
+      try {
+        const date = new Date(dateStr);
+        
+        // Extract the original timezone offset from the ISO string
+        const tzMatch = dateStr.match(/([+-])(\d{2}):(\d{2})$/);
+        
+        if (tzMatch) {
+          // Calculate the offset in minutes
+          const sign = tzMatch[1] === '+' ? 1 : -1;
+          const offsetHours = parseInt(tzMatch[2]);
+          const offsetMinutes = parseInt(tzMatch[3]);
+          const totalOffsetMinutes = sign * (offsetHours * 60 + offsetMinutes);
+          
+          // Get UTC time
+          const utcTime = date.getTime() + (date.getTimezoneOffset() * 60000);
+          
+          // Apply the original timezone offset
+          const localTime = new Date(utcTime + (totalOffsetMinutes * 60000));
+          
+          // Format with AM/PM
+          const hours = localTime.getHours();
+          const minutes = localTime.getMinutes();
+          const ampm = hours >= 12 ? 'PM' : 'AM';
+          const displayHours = hours % 12 || 12;
+          const displayMinutes = minutes.toString().padStart(2, '0');
+          
+          const month = localTime.toLocaleDateString('en-US', { month: 'short' });
+          const day = localTime.getDate();
+          
+          return `${month} ${day}, ${displayHours}:${displayMinutes} ${ampm}`;
+        }
+        
+        // Fallback if no timezone info
+        return date.toLocaleString('en-US', { 
+          month: 'short', 
+          day: 'numeric',
+          hour: '2-digit',
+          minute: '2-digit',
+          hour12: true
+        });
+      } catch (error) {
+        return 'Invalid date';
+      }
+    }
+
+    // Load data
+    const cacheV = Date.now();
+    Promise.all([
+      fetch(`data/itinerary.json?v=${cacheV}`).then(r => r.json()),
+      fetch(`data/activities.json?v=${cacheV}`).then(r => r.json()),
+      fetch(`data/restaurants.json?v=${cacheV}`).then(r => r.json())
+    ])
+    .then(([itinerary, activitiesData, restaurantsData]) => {
+      // Set trip title
+      document.getElementById('tripTitle').textContent = itinerary.trip_name || 'Trip Itinerary';
+
+      // Build activity map
+      const activityMap = {};
+      if (activitiesData.activities) {
+        activitiesData.activities.forEach(act => {
+          activityMap[act.id] = act;
+        });
+      }
+
+      // Render sections
+      renderDayPlan(itinerary.day_plan, activityMap, restaurantsData.restaurants);
+      renderTransit(itinerary.transport || itinerary.transit);
+      renderAccommodation(itinerary.accommodations);
+      renderRestaurants(restaurantsData.restaurants, itinerary.day_plan);
+      renderActivities(activitiesData.activities, itinerary.day_plan);
+    })
+    .catch(err => {
+      console.error('Error loading data:', err);
+      document.querySelectorAll('.loading').forEach(el => {
+        el.innerHTML = `<div class="error">Error loading data: ${err.message}</div>`;
+      });
+    });
+
+    function renderDayPlan(dayPlan, activityMap, restaurants) {
+      const container = document.getElementById('dayPlanContent');
+      
+      console.log('Rendering day plan with', dayPlan ? dayPlan.length : 0, 'days');
+      
+      if (!Array.isArray(dayPlan) || dayPlan.length === 0) {
+        container.innerHTML = '<p>No day plan available</p>';
+        return;
+      }
+
+      // Build restaurant map
+      const restaurantMap = {};
+      if (Array.isArray(restaurants)) {
+        restaurants.forEach(rest => {
+          restaurantMap[rest.id] = rest;
+        });
+      }
+
+      container.innerHTML = dayPlan.map((day, index) => {
+        let contentHtml = '';
+
+        // Travel info
+        if (day.travel) {
+          contentHtml += `
+            <div class="info-block">
+              <div class="info-label">Travel</div>
+              <p>${day.travel}</p>
+            </div>
+          `;
+        }
+
+        // Tasks
+        if (Array.isArray(day.task) && day.task.length > 0) {
+          contentHtml += `
+            <div class="info-block">
+              <div class="info-label">Tasks</div>
+              <ul>
+                ${day.task.map(t => `<li>${t}</li>`).join('')}
+              </ul>
+            </div>
+          `;
+        }
+
+        // Food
+        if (day.food) {
+          const meals = [];
+          if (day.food.breakfast && day.food.breakfast > 0) {
+            const rest = restaurantMap[day.food.breakfast];
+            if (rest) meals.push(`Breakfast: <a href="food.html?id=${rest.id}">${rest.name}</a>`);
+          }
+          if (day.food.lunch && day.food.lunch > 0) {
+            const rest = restaurantMap[day.food.lunch];
+            if (rest) meals.push(`Lunch: <a href="food.html?id=${rest.id}">${rest.name}</a>`);
+          }
+          if (day.food.Dinner && day.food.Dinner > 0) {
+            const rest = restaurantMap[day.food.Dinner];
+            if (rest) meals.push(`Dinner: <a href="food.html?id=${rest.id}">${rest.name}</a>`);
+          }
+          if (day.food.dinner && day.food.dinner > 0) {
+            const rest = restaurantMap[day.food.dinner];
+            if (rest) meals.push(`Dinner: <a href="food.html?id=${rest.id}">${rest.name}</a>`);
+          }
+          
+          // Add "others" without label - just the restaurant names
+          if (day.food.others && Array.isArray(day.food.others) && day.food.others.length > 0) {
+            day.food.others.forEach(restId => {
+              if (restId > 0) {
+                const rest = restaurantMap[restId];
+                if (rest) meals.push(`<a href="food.html?id=${rest.id}">${rest.name}</a>`);
+              }
+            });
+          }
+          
+          if (meals.length > 0) {
+            contentHtml += `
+              <div class="info-block">
+                <div class="info-label">Food</div>
+                <ul>
+                  ${meals.map(m => `<li>${m}</li>`).join('')}
+                </ul>
+              </div>
+            `;
+          }
+        }
+
+        // Activities
+        if (Array.isArray(day.activity_ids) && day.activity_ids.length > 0) {
+          contentHtml += `
+            <div class="info-block">
+              <div class="info-label">Activities</div>
+              <ul>
+                ${day.activity_ids.map(id => {
+                  const act = activityMap[id];
+                  const name = act ? act.name : `Activity ${id}`;
+                  return `<li><a href="activity.html?id=${id}">${name}</a></li>`;
+                }).join('')}
+              </ul>
+            </div>
+          `;
+        }
+
+        return `
+          <div class="day-card" data-index="${index}">
+            <div class="day-header">
+              <div class="day-left">
+                <div class="day-date">${formatDate(day.date)}</div>
+                <div class="day-title">${day.description}</div>
+              </div>
+              <div class="day-arrow">▼</div>
+            </div>
+            <div class="day-body">
+              <div class="day-content">
+                ${contentHtml}
+              </div>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      // Add click handlers for collapsible
+      document.querySelectorAll('.day-header').forEach(header => {
+        header.addEventListener('click', () => {
+          const card = header.closest('.day-card');
+          card.classList.toggle('expanded');
+        });
+      });
+
+      // Auto-expand closest day to today
+      const today = new Date();
+      today.setHours(0, 0, 0, 0);
+      let closestIndex = 0;
+      let closestDiff = Infinity;
+
+      dayPlan.forEach((day, index) => {
+        const dayDate = new Date(day.date);
+        dayDate.setHours(0, 0, 0, 0);
+        const diff = Math.abs(dayDate - today);
+        if (diff < closestDiff) {
+          closestDiff = diff;
+          closestIndex = index;
+        }
+      });
+
+      const closestCard = document.querySelector(`.day-card[data-index="${closestIndex}"]`);
+      if (closestCard) {
+        closestCard.classList.add('expanded');
+      }
+    }
+
+    function renderTransit(transport) {
+      const container = document.getElementById('transitContent');
+      
+      if (!Array.isArray(transport) || transport.length === 0) {
+        container.innerHTML = '<p>No travel information available</p>';
+        return;
+      }
+
+      // Helper function to calculate duration in hours and minutes
+      function calculateDuration(startTime, endTime) {
+        if (!startTime || !endTime) return 'TBD';
+        const start = new Date(startTime);
+        const end = new Date(endTime);
+        const diff = end - start;
+        const hours = Math.floor(diff / (1000 * 60 * 60));
+        const minutes = Math.round((diff % (1000 * 60 * 60)) / (1000 * 60));
+        
+        if (hours > 0 && minutes > 0) {
+          return `${hours}h ${minutes}m`;
+        } else if (hours > 0) {
+          return `${hours}h`;
+        } else {
+          return `${minutes}m`;
+        }
+      }
+
+      container.innerHTML = transport.map((journey, journeyIndex) => {
+        const journeyTitle = `${journey.from} → ${journey.to}`;
+        const legs = journey.legs || journey.transit || [];
+        
+        // Calculate total journey duration
+        let journeyDuration = 'TBD';
+        if (legs.length > 0) {
+          const firstLeg = legs[0];
+          const lastLeg = legs[legs.length - 1];
+          const startTime = firstLeg.boarding_datetime || firstLeg.pickup_datetime;
+          const endTime = lastLeg.arrival_datetime;
+          journeyDuration = calculateDuration(startTime, endTime);
+        }
+        
+        const legsHtml = legs.map((leg, legIndex) => {
+          // Determine route
+          let route = `${leg.from} → ${leg.to}`;
+          
+          // Determine time label based on transport type
+          const departLabel = leg.transport_type === 'Plane' ? 'Boarding' : 'Pickup';
+          const arriveLabel = 'Arrival';
+          
+          // Format times
+          const departTime = leg.boarding_datetime || leg.pickup_datetime;
+          const arriveTime = leg.arrival_datetime;
+          
+          // Calculate leg duration
+          const legDuration = calculateDuration(departTime, arriveTime);
+          
+          // Check if booking is needed
+          const needsBooking = !leg.booking_reference || leg.booking_reference.trim() === '';
+          const legClass = needsBooking ? 'transport-leg needs-booking' : 'transport-leg';
+          
+          // Build carrier info
+          let carrierInfo = leg.carrier_name || 'TBD';
+          if (leg.transport_type === 'Plane' && leg.carrier_id) {
+            carrierInfo += ` ${leg.carrier_id}`;
+          }
+          
+          return `
+            <div class="${legClass}">
+              <div class="transport-leg-header">
+                <span class="transport-type">${leg.transport_type}</span>
+                <span class="transport-carrier">${carrierInfo}</span>
+              </div>
+              <div class="transport-route">${route}</div>
+              <div class="transport-times">
+                <div class="time-item">
+                  <span class="time-label">${departLabel}</span>
+                  <span class="time-value">${departTime ? formatDateTime(departTime) : 'TBD'}</span>
+                  <span class="time-duration">${legDuration}</span>
+                </div>
+                <div class="time-item">
+                  <span class="time-label">${arriveLabel}</span>
+                  <span class="time-value">${arriveTime ? formatDateTime(arriveTime) : 'TBD'}</span>
+                </div>
+              </div>
+              <div class="transport-booking ${needsBooking ? 'booking-warning' : ''}">
+                <strong>Booking:</strong> ${needsBooking ? '⚠️ Need to book' : leg.booking_reference}
+              </div>
+              ${leg.notes ? `
+                <div class="transport-notes">
+                  <strong>Notes:</strong> ${leg.notes}
+                </div>
+              ` : ''}
+            </div>
+          `;
+        }).join('');
+        
+        return `
+          <div class="day-card journey-card-collapsible" data-index="${journeyIndex}">
+            <div class="day-header">
+              <div class="day-left">
+                <div class="journey-title">${journeyTitle}</div>
+                <div class="journey-subtitle">${legs.length} leg${legs.length !== 1 ? 's' : ''} • ${journeyDuration}</div>
+              </div>
+              <div class="day-arrow">▼</div>
+            </div>
+            <div class="day-body">
+              <div class="day-content">
+                ${legsHtml}
+              </div>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      // Add click handlers for collapsible
+      document.querySelectorAll('.journey-card-collapsible .day-header').forEach(header => {
+        header.addEventListener('click', () => {
+          const card = header.closest('.day-card');
+          card.classList.toggle('expanded');
+        });
+      });
+
+      // Auto-expand journey closest to today
+      const today = new Date();
+      today.setHours(0, 0, 0, 0);
+      let closestIndex = 0;
+      let closestDiff = Infinity;
+
+      transport.forEach((journey, index) => {
+        const legs = journey.legs || journey.transit || [];
+        if (legs.length > 0) {
+          const firstLeg = legs[0];
+          const startTime = firstLeg.boarding_datetime || firstLeg.pickup_datetime;
+          if (startTime) {
+            const journeyDate = new Date(startTime);
+            journeyDate.setHours(0, 0, 0, 0);
+            const diff = Math.abs(journeyDate - today);
+            if (diff < closestDiff) {
+              closestDiff = diff;
+              closestIndex = index;
+            }
+          }
+        }
+      });
+
+      const closestCard = document.querySelector(`.journey-card-collapsible[data-index="${closestIndex}"]`);
+      if (closestCard) {
+        closestCard.classList.add('expanded');
+      }
+    }
+
+    function renderAccommodation(accommodations) {
+      const container = document.getElementById('accommodationContent');
+      
+      if (!Array.isArray(accommodations) || accommodations.length === 0) {
+        container.innerHTML = '<p>No accommodation information available</p>';
+        return;
+      }
+
+      const today = new Date();
+      today.setHours(0, 0, 0, 0);
+
+      container.innerHTML = accommodations.map((acc, index) => {
+        let checkinFormatted = 'Not specified';
+        let checkoutFormatted = 'Not specified';
+        let daysText = '';
+        
+        // Parse and format check-in date
+        const checkinDate = acc.checkin_datetime ? new Date(acc.checkin_datetime) : null;
+        if (checkinDate && !isNaN(checkinDate.getTime())) {
+          checkinFormatted = checkinDate.toLocaleString('en-US', { 
+            weekday: 'short', 
+            month: 'short', 
+            day: 'numeric',
+            hour: '2-digit',
+            minute: '2-digit'
+          });
+          
+          // Calculate days until check-in
+          const checkinDateOnly = new Date(checkinDate);
+          checkinDateOnly.setHours(0, 0, 0, 0);
+          const daysUntilCheckin = Math.ceil((checkinDateOnly - today) / (1000 * 60 * 60 * 24));
+          
+          // Parse checkout date for days remaining calculation
+          const checkoutDate = acc.checkout_datetime ? new Date(acc.checkout_datetime) : null;
+          if (checkoutDate && !isNaN(checkoutDate.getTime())) {
+            checkoutFormatted = checkoutDate.toLocaleString('en-US', { 
+              weekday: 'short', 
+              month: 'short', 
+              day: 'numeric',
+              hour: '2-digit',
+              minute: '2-digit'
+            });
+            
+            const checkoutDateOnly = new Date(checkoutDate);
+            checkoutDateOnly.setHours(0, 0, 0, 0);
+            const daysRemaining = Math.ceil((checkoutDateOnly - today) / (1000 * 60 * 60 * 24));
+            
+            // Determine which message to show
+            if (daysUntilCheckin > 0) {
+              daysText = `${daysUntilCheckin} day${daysUntilCheckin !== 1 ? 's' : ''} until check-in`;
+            } else if (daysRemaining > 0) {
+              daysText = `${daysRemaining} day${daysRemaining !== 1 ? 's' : ''} remaining`;
+            } else {
+              daysText = 'Checked out';
+            }
+          }
+        }
+
+        const hasDirectionMap = acc.google_map_direction && acc.google_map_direction.includes('embed');
+
+        return `
+          <div class="day-card accommodation-card-collapsible" data-index="${index}">
+            <div class="day-header">
+              <div class="day-left">
+                <div class="accommodation-title">${acc.name}${acc.state && acc.County ? ` - ${acc.state}, ${acc.County}` : ''}</div>
+                <div class="accommodation-subtitle">Check-in: ${checkinFormatted}${daysText ? ` • ${daysText}` : ''}</div>
+              </div>
+              <div class="day-arrow">▼</div>
+            </div>
+            <div class="day-body">
+              <div class="day-content">
+                <div class="info-block">
+                  <div class="info-label">Details</div>
+                  <p><strong>Check-out:</strong> ${checkoutFormatted}</p>
+                  ${acc.timezone ? `<p><strong>Timezone:</strong> ${acc.timezone}</p>` : ''}
+                  ${acc.booking_reference ? `<p><strong>Booking Reference:</strong> ${acc.booking_reference}</p>` : ''}
+                </div>
+
+                ${acc.google_map ? `
+                  <div class="info-block">
+                    <div class="info-label">Location</div>
+                    <p><a href="${acc.google_map}" target="_blank">📍 Open in Google Maps</a></p>
+                  </div>
+                ` : ''}
+
+                ${hasDirectionMap ? `
+                  <div class="info-block">
+                    <div class="info-label">Directions from Airport</div>
+                    <div class="map-container-small">
+                      <iframe
+                        loading="lazy"
+                        src="${acc.google_map_direction}"
+                        allowfullscreen>
+                      </iframe>
+                    </div>
+                  </div>
+                ` : ''}
+
+                ${acc.url ? `
+                  <div class="info-block">
+                    <div class="info-label">Website</div>
+                    <p><a href="${acc.url}" target="_blank">${acc.url}</a></p>
+                  </div>
+                ` : ''}
+
+                ${acc.notes ? `
+                  <div class="info-block">
+                    <div class="info-label">Notes</div>
+                    <p>${acc.notes}</p>
+                  </div>
+                ` : ''}
+              </div>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      // Add click handlers for collapsible
+      document.querySelectorAll('.accommodation-card-collapsible .day-header').forEach(header => {
+        header.addEventListener('click', () => {
+          const card = header.closest('.day-card');
+          card.classList.toggle('expanded');
+        });
+      });
+
+      // Auto-expand accommodation where we're currently staying or closest to today
+      const todayTime = new Date();
+      let expandIndex = 0;
+      let closestDiff = Infinity;
+
+      accommodations.forEach((acc, index) => {
+        const checkinDate = acc.checkin_datetime ? new Date(acc.checkin_datetime) : null;
+        const checkoutDate = acc.checkout_datetime ? new Date(acc.checkout_datetime) : null;
+
+        if (checkinDate && checkoutDate) {
+          // Check if we're currently staying here
+          if (todayTime >= checkinDate && todayTime <= checkoutDate) {
+            expandIndex = index;
+            closestDiff = 0;
+          } else if (closestDiff > 0) {
+            // Find closest check-in date
+            const diff = Math.abs(checkinDate - todayTime);
+            if (diff < closestDiff) {
+              closestDiff = diff;
+              expandIndex = index;
+            }
+          }
+        }
+      });
+
+      const expandCard = document.querySelector(`.accommodation-card-collapsible[data-index="${expandIndex}"]`);
+      if (expandCard) {
+        expandCard.classList.add('expanded');
+      }
+    }
+
+    function renderRestaurants(restaurants, dayPlan) {
+      const container = document.getElementById('restaurantsContent');
+      
+      if (!Array.isArray(restaurants) || restaurants.length === 0) {
+        container.innerHTML = '<p>No restaurants available</p>';
+        return;
+      }
+
+      // Collect all restaurant IDs from day plan
+      const scheduledRestaurants = new Set();
+      if (dayPlan && Array.isArray(dayPlan)) {
+        dayPlan.forEach(day => {
+          if (day.food) {
+            if (day.food.breakfast) scheduledRestaurants.add(day.food.breakfast);
+            if (day.food.lunch) scheduledRestaurants.add(day.food.lunch);
+            if (day.food.Dinner) scheduledRestaurants.add(day.food.Dinner);
+            if (day.food.dinner) scheduledRestaurants.add(day.food.dinner);
+            // Add restaurants from 'others' array
+            if (day.food.others && Array.isArray(day.food.others)) {
+              day.food.others.forEach(id => scheduledRestaurants.add(id));
+            }
+          }
+        });
+      }
+
+      container.innerHTML = '<div class="grid">' + restaurants.map(rest => {
+        const isScheduled = scheduledRestaurants.has(rest.id);
+        const itemClass = isScheduled ? 'grid-item scheduled-item' : 'grid-item';
+        return `
+          <a href="food.html?id=${rest.id}" class="grid-item-link">
+            <div class="${itemClass}">
+              <h3>${rest.name}</h3>
+              ${rest.notes ? `<p class="item-notes">${rest.notes}</p>` : ''}
+              ${isScheduled ? '<div class="scheduled-badge">📅 In Day Plan</div>' : ''}
+            </div>
+          </a>
+        `;
+      }).join('') + '</div>';
+    }
+
+    function renderActivities(activities, dayPlan) {
+      const container = document.getElementById('activitiesContent');
+      
+      if (!Array.isArray(activities) || activities.length === 0) {
+        container.innerHTML = '<p>No activities available</p>';
+        return;
+      }
+
+      // Collect all activity IDs from day plan
+      const scheduledActivities = new Set();
+      if (dayPlan && Array.isArray(dayPlan)) {
+        dayPlan.forEach(day => {
+          if (day.activity_ids && Array.isArray(day.activity_ids)) {
+            day.activity_ids.forEach(id => scheduledActivities.add(id));
+          }
+        });
+      }
+
+      container.innerHTML = '<div class="grid">' + activities.map(act => {
+        const isScheduled = scheduledActivities.has(act.id);
+        const itemClass = isScheduled ? 'grid-item scheduled-item' : 'grid-item';
+        return `
+          <a href="activity.html?id=${act.id}" class="grid-item-link">
+            <div class="${itemClass}">
+              <h3>${act.name}</h3>
+              ${act.notes ? `<p class="item-notes">${act.notes}</p>` : ''}
+              ${isScheduled ? '<div class="scheduled-badge">📅 In Day Plan</div>' : ''}
+            </div>
+          </a>
+        `;
+      }).join('') + '</div>';
+    }
+  </script>
+</body>
+</html>
